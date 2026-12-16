@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="id"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Detail Desain — Katalog UMKM</title>
+  <title>Detail Ide — Katalog UMKM</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -101,147 +101,149 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <!-- App Bar Kontekstual -->
     <header class="px-lg pt-lg pb-md flex items-center justify-between gap-sm">
       <div class="flex items-center gap-sm">
-        <a href="../katalog-desain/KatalogDesain.html" aria-label="Kembali ke Katalog Desain" class="inline-flex items-center justify-center w-tap-min h-tap-min rounded-full bg-surface-card border border-outline text-on-surface hover:bg-primary-soft transition-colors">
+        <a href="../eksplorasi-ide/EksplorasiIde.html" aria-label="Kembali ke Eksplorasi Ide" class="inline-flex items-center justify-center w-tap-min h-tap-min rounded-full bg-surface-card border border-outline text-on-surface hover:bg-primary-soft transition-colors">
           <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">arrow_back</span>
         </a>
-        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Detail Desain</h1>
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Detail Ide</h1>
       </div>
 
-      <button id="btn-favorit-header" type="button" aria-label="Simpan tata letak ke favorit" aria-pressed="false" class="inline-flex items-center justify-center w-tap-min h-tap-min rounded-full bg-surface-card border border-outline text-on-surface hover:bg-primary-soft hover:text-primary transition-colors">
-        <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">favorite_border</span>
-      </button>
+      <div class="flex items-center gap-xs">
+        <button type="button" aria-label="Simpan ke favorit" class="inline-flex items-center justify-center w-tap-min h-tap-min rounded-full bg-surface-card border border-outline text-on-surface hover:bg-primary-soft hover:text-primary transition-colors">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">favorite_border</span>
+        </button>
+        <button type="button" aria-label="Masukkan ke folder koleksi" class="inline-flex items-center justify-center w-tap-min h-tap-min rounded-full bg-surface-card border border-outline text-on-surface hover:bg-primary-soft hover:text-primary transition-colors">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">create_new_folder</span>
+        </button>
+      </div>
     </header>
 
     <!-- Konten Utama -->
     <main class="px-lg flex flex-col gap-lg">
 
-      <!-- Contoh Desain Promo dengan 3 Penanda Bernomor -->
-      <section aria-label="Contoh tata letak desain" class="flex flex-col gap-md">
-        <div class="relative w-full aspect-square rounded-lg overflow-hidden border border-outline bg-surface-card shadow-sm flex flex-col justify-between p-md">
-          <!-- Foto Piring Jajanan (~70% area di tengah) -->
-          <div class="relative w-full flex-1 rounded-md overflow-hidden border border-outline bg-surface-subtle">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCvwqa7qDyqoQsnMS-QZIPSwldk9t5IzPA50u5vRIIEJkK5wSxgdctXZvIAP0JTGVRsagxBUTUvpPdAc3KSBlwwr277p_UeXe1wZvBVN1Qz3yF_7DttX0GPZsOcbRh1s_LoX9nyGzx5zPf2waU0lSmIv8ne-DU0oh1W336l5DvNEawegUdAtIcSGZbo436M7e3ZBd7npMOrZsr14JRLCtpXEUq1LFrcTkbZv7W3ruvMGn60jtXuXqQpmy-4YGVvZQ" alt="Foto piring jajanan klepon dan kue lapis untuk contoh desain promo" class="w-full h-full object-cover">
-            <!-- Penanda 1: Foto Produk -->
-            <span class="absolute top-1/2 left-md -translate-y-1/2 w-7 h-7 rounded-full bg-primary text-on-primary border border-surface-card shadow-sm inline-flex items-center justify-center font-label text-label-sm tabular-nums">1</span>
+      <!-- Hero Image dengan Label Overlay -->
+      <section aria-label="Contoh hasil foto" class="flex flex-col gap-md">
+        <div class="relative w-full aspect-[16/10] rounded-lg overflow-hidden border border-outline bg-surface-subtle shadow-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKdXbhKOt0Jr5j2zVQC_LWoDl7lk05ZFqoTf75q-GlB9ctyM0gMNH4SB90ZCkWjvjDv_-wCzRN6oM7QLVFy-GWGyRATeDbw0IGNyT-bBzQnwf-NH1E2fXVdODh0m8xAZYRq-706OQ-tmWBB3cuCR5O_Belj9_PethuXZr5_7f5kcPuEl_ELZbMJ4CgJSMYFghxY1h45H5-dOKeyi6C7_mKuqeAtZoUJ25KL8eBd1nhot9_v_O23o007q8jNA" alt="Contoh hasil foto close-up 45 derajat jajanan sore pisang goreng dan risoles" class="w-full h-full object-cover">
+          <div class="absolute bottom-md left-md right-md flex justify-start">
+            <span class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-on-surface text-surface shadow-sm">
+              <span class="material-symbols-outlined text-label-sm" aria-hidden="true">photo_camera</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Contoh hasil foto dari dekat</span>
+            </span>
+          </div>
+        </div>
 
-            <!-- Label Harga Kuning di Pojok Kanan Atas + Penanda 2 -->
-            <div class="absolute top-sm right-sm flex items-center gap-xs">
-              <span class="w-7 h-7 rounded-full bg-primary text-on-primary border border-surface-card shadow-sm inline-flex items-center justify-center font-label text-label-sm tabular-nums">2</span>
-              <span class="px-md py-xs rounded-full bg-secondary text-on-secondary shadow-sm">
-                <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums">Rp10.000</span>
+        <!-- Judul & Chips -->
+        <div class="flex flex-col gap-sm">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface text-balance">Paket Jajanan Sore Hemat Akhir Pekan</h2>
+          <div class="flex flex-wrap items-center justify-between gap-sm">
+            <div class="flex flex-wrap items-center gap-xs">
+              <span class="inline-flex items-center px-md py-xs rounded-full bg-primary-soft text-on-primary-soft">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Jajanan</span>
+              </span>
+              <span class="inline-flex items-center px-md py-xs rounded-full bg-surface-subtle text-on-surface">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Foto Produk</span>
               </span>
             </div>
+            <!-- COMPONENT: badge-success -->
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-success text-on-success">
+              <span class="material-symbols-outlined text-label-sm" aria-hidden="true">schedule</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">10 Menit</span>
+            </span>
           </div>
-
-          <!-- Bar Hijau Kontak WA di Bagian Bawah + Penanda 3 -->
-          <div class="mt-sm rounded-md bg-success text-on-success px-md py-sm flex items-center justify-between gap-sm">
-            <div class="flex items-center gap-xs">
-              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
-              <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">Pesan WA 0812-3456-7890</span>
-            </div>
-            <span class="w-7 h-7 rounded-full bg-primary text-on-primary border border-surface-card inline-flex items-center justify-center font-label text-label-sm tabular-nums shrink-0">3</span>
-          </div>
-        </div>
-
-        <!-- Keterangan 3 Penanda Komposisi -->
-        <div class="grid grid-cols-3 gap-xs">
-          <div class="bg-surface-card border border-outline rounded-md p-sm flex items-center gap-xs">
-            <span class="w-6 h-6 rounded-full bg-primary text-on-primary inline-flex items-center justify-center font-label text-label-sm shrink-0 tabular-nums">1</span>
-            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Foto 70% area</span>
-          </div>
-          <div class="bg-surface-card border border-outline rounded-md p-sm flex items-center gap-xs">
-            <span class="w-6 h-6 rounded-full bg-primary text-on-primary inline-flex items-center justify-center font-label text-label-sm shrink-0 tabular-nums">2</span>
-            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Harga kontras</span>
-          </div>
-          <div class="bg-surface-card border border-outline rounded-md p-sm flex items-center gap-xs">
-            <span class="w-6 h-6 rounded-full bg-primary text-on-primary inline-flex items-center justify-center font-label text-label-sm shrink-0 tabular-nums">3</span>
-            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Kontak WA</span>
-          </div>
-        </div>
-
-        <!-- Judul & Subteks -->
-        <div class="flex flex-col gap-xs">
-          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface text-balance">Bingkai Harga Pojok Bawah</h2>
-          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-secondary">Gaya: Minimalis | Cocok untuk: Foto</p>
         </div>
       </section>
 
-      <!-- Section Checklist Elemen Visual Sebelum Unggah -->
-      <section aria-labelledby="judul-checklist" class="flex flex-col gap-md">
+      <!-- Langkah 1: Panduan Sudut Foto -->
+      <section aria-labelledby="judul-langkah-1">
         <article class="bg-surface-card border border-outline rounded-lg p-lg flex flex-col gap-md shadow-sm">
-          <h3 id="judul-checklist" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Cek Dulu Sebelum Posting</h3>
+          <header class="flex items-center gap-sm">
+            <span class="w-8 h-8 rounded-full bg-primary-soft text-primary inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">camera_alt</span>
+            </span>
+            <h3 id="judul-langkah-1" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Langkah 1: Panduan Sudut Foto</h3>
+          </header>
+
+          <ol class="flex flex-col gap-md">
+            <li class="flex items-start gap-md">
+              <span class="w-7 h-7 rounded-full bg-primary text-on-primary inline-flex items-center justify-center shrink-0 font-label text-label-sm tabular-nums">1</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Dekatkan ke cahaya pintu atau jendela, lalu matikan flash HP.</p>
+            </li>
+            <li class="flex items-start gap-md">
+              <span class="w-7 h-7 rounded-full bg-primary text-on-primary inline-flex items-center justify-center shrink-0 font-label text-label-sm tabular-nums">2</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Arahkan kamera sedikit miring dari atas supaya jajanan terlihat lebih menarik.</p>
+            </li>
+            <li class="flex items-start gap-md">
+              <span class="w-7 h-7 rounded-full bg-primary text-on-primary inline-flex items-center justify-center shrink-0 font-label text-label-sm tabular-nums">3</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Singkirkan plastik dan nota dari latar supaya foto tampak rapi.</p>
+            </li>
+          </ol>
+        </article>
+      </section>
+
+      <!-- Langkah 2: Kalimat Promosi Siap Pakai -->
+      <section aria-labelledby="judul-langkah-2" class="flex flex-col gap-md">
+        <article class="bg-surface-card border border-outline rounded-lg p-lg flex flex-col gap-md shadow-sm">
+          <header class="flex items-center gap-sm">
+            <span class="w-8 h-8 rounded-full bg-secondary-soft text-on-secondary-soft inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_note</span>
+            </span>
+            <h3 id="judul-langkah-2" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Langkah 2: Kalimat Promosi Siap Pakai</h3>
+          </header>
 
           <div class="flex flex-col gap-sm">
-            <!-- Checkbox 1 (tercentang) -->
-            <label class="flex items-start gap-md p-sm rounded-md bg-surface border border-outline cursor-pointer min-h-tap-min">
-              <input type="checkbox" checked class="checklist-item mt-xs w-6 h-6 rounded-sm border-outline-strong text-primary focus:ring-primary shrink-0">
-              <span class="flex flex-col gap-xs">
-                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Foto produk utama terlihat jelas dan terang</span>
-                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-secondary">Pastikan makanan tidak buram atau gelap.</span>
-              </span>
-            </label>
+            <!-- Blok PEMBUKA -->
+            <div class="bg-surface border border-outline rounded-md p-md flex flex-col gap-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary-soft">PEMBUKA</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Sore-sore paling pas ngemil yang hangat dan gurih!</p>
+            </div>
 
-            <!-- Checkbox 2 (tercentang) -->
-            <label class="flex items-start gap-md p-sm rounded-md bg-surface border border-outline cursor-pointer min-h-tap-min">
-              <input type="checkbox" checked class="checklist-item mt-xs w-6 h-6 rounded-sm border-outline-strong text-primary focus:ring-primary shrink-0">
-              <span class="flex flex-col gap-xs">
-                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Harga atau informasi promo tertulis terbaca</span>
-                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-secondary">Gunakan warna label yang kontras dengan latar.</span>
-              </span>
-            </label>
+            <!-- Blok ISI -->
+            <div class="bg-surface border border-outline rounded-md p-md flex flex-col gap-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary-soft">ISI</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Paket Hemat Jajanan Sore cuma Rp10.000 dapat 3 varian favorit.</p>
+            </div>
 
-            <!-- Checkbox 3 -->
-            <label class="flex items-start gap-md p-sm rounded-md bg-surface border border-outline cursor-pointer min-h-tap-min">
-              <input type="checkbox" class="checklist-item mt-xs w-6 h-6 rounded-sm border-outline-strong text-primary focus:ring-primary shrink-0">
-              <span class="flex flex-col gap-xs">
-                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Kontak pemesanan dan lokasi toko tercantum</span>
-                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-secondary">Pembeli tahu cara pesan lewat WA atau datang langsung.</span>
-              </span>
-            </label>
-
-            <!-- Checkbox 4 -->
-            <label class="flex items-start gap-md p-sm rounded-md bg-surface border border-outline cursor-pointer min-h-tap-min">
-              <input type="checkbox" class="checklist-item mt-xs w-6 h-6 rounded-sm border-outline-strong text-primary focus:ring-primary shrink-0">
-              <span class="flex flex-col gap-xs">
-                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Tampilan warna selaras dan tidak terlalu penuh teks</span>
-                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-secondary">Sisakan ruang kosong agar foto tetap jadi fokus utama.</span>
-              </span>
-            </label>
+            <!-- Blok AJAKAN -->
+            <div class="bg-surface border border-outline rounded-md p-md flex flex-col gap-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary-soft">AJAKAN</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Yuk mampir ke Toko Ibu Rina (Jl. Merdeka No.12) atau pesan WA 0812-3456-7890!</p>
+            </div>
           </div>
         </article>
 
-        <!-- Banner Progres Kuning Soft (Default 2/4) -->
-        <div id="banner-progres-kuning" role="status" aria-live="polite" class="bg-secondary-soft border border-outline rounded-lg p-lg flex items-start gap-md text-on-secondary-soft">
-          <span class="material-symbols-outlined text-headline-sm shrink-0" aria-hidden="true">pending_actions</span>
-          <p data-design-text-token="body-md" class="font-body text-body-md text-pretty">
-            <strong>2/4 tercentang — Hampir siap!</strong> Lengkapi sisa poin yang belum tercentang agar pembeli tidak bingung.
-          </p>
-        </div>
-
-        <!-- Banner Progres Hijau (Variant 4/4) -->
-        <div id="banner-progres-hijau" role="status" aria-live="polite" class="hidden bg-success-soft border border-success rounded-lg p-lg flex items-center gap-md text-on-success-soft">
-          <span class="material-symbols-outlined text-headline-sm shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
-          <p data-design-text-token="label-lg" class="font-label text-label-lg">4/4 tercentang — Siap diunggah!</p>
-        </div>
-
-        <!-- Tombol Bawah: Primary + Simpan ke Favorit -->
+        <!-- Tombol Aksi Utama & Sekunder -->
         <div class="flex flex-col gap-sm">
-          <!-- COMPONENT: button-primary -->
-          <a href="../pratinjau-feed/PratinjauFeed.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-tap-min px-lg py-md rounded-md bg-primary text-on-primary hover:bg-primary-hover active:scale-95 transition-transform duration-tap-feedback">
-            <span data-design-text-token="label-lg" class="font-label text-label-lg">Pakai Bingkai Ini</span>
-          </a>
-
-          <!-- COMPONENT: button-secondary -->
-          <button id="btn-simpan-favorit" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" aria-pressed="false" class="w-full inline-flex items-center justify-center gap-sm min-h-tap-min px-lg py-md rounded-md bg-primary-soft text-on-primary-soft border border-outline hover:bg-surface-subtle active:scale-95 transition-all duration-tap-feedback">
-            <span id="icon-simpan-favorit" class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">favorite_border</span>
-            <span id="label-simpan-favorit" data-design-text-token="label-lg" class="font-label text-label-lg">Simpan ke Favorit</span>
+          <!-- COMPONENT: button-with-icon -->
+          <button id="btn-salin-kalimat" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-sm min-h-tap-min px-lg py-md rounded-md bg-primary text-on-primary hover:bg-primary-hover active:scale-95 transition-transform duration-tap-feedback focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Salin Kalimat Promosi</span>
           </button>
+
+          <div class="grid grid-cols-2 gap-sm">
+            <button type="button" class="inline-flex items-center justify-center gap-xs min-h-tap-min px-md py-sm rounded-md bg-surface-card border border-success text-on-success-soft hover:bg-success-soft transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Tandai Sudah Dipakai</span>
+            </button>
+
+            <button type="button" class="inline-flex items-center justify-center gap-xs min-h-tap-min px-md py-sm rounded-md bg-surface-card border border-primary text-on-primary-soft hover:bg-primary-soft transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite_border</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Simpan ke Favorit</span>
+            </button>
+          </div>
         </div>
       </section>
 
     </main>
 
-    <!-- Bottom Navigation Tetap 5 Tab (Tab Desain Aktif) -->
+    <!-- Toast Sukses State Kedua -->
+    <div id="toast-salin" role="status" aria-live="polite" class="hidden fixed bottom-20 left-0 right-0 z-30 flex justify-center px-lg pointer-events-none">
+      <div class="w-full max-w-md bg-success text-on-success rounded-md px-lg py-md shadow-md flex items-center gap-sm pointer-events-auto">
+        <span class="material-symbols-outlined text-title-md shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Kalimat promosi berhasil disalin!</span>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation Tetap 5 Tab (Tab Ide Aktif) -->
     <nav aria-label="Menu utama aplikasi" class="fixed bottom-0 left-0 right-0 z-20 flex justify-center pointer-events-none">
       <div class="w-full max-w-md bg-surface-card border-t border-outline px-sm py-xs pointer-events-auto">
         <div role="tablist" aria-label="Navigasi utama" class="grid grid-cols-5 items-center">
@@ -252,16 +254,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <span data-design-text-token="label-sm" class="font-label text-label-sm">Beranda</span>
           </a>
 
-          <a href="../eksplorasi-ide/EksplorasiIde.html" role="tab" aria-selected="false" class="flex flex-col items-center justify-center gap-xs min-h-tap-min py-xs text-on-surface-secondary hover:text-on-surface">
-            <span class="inline-flex items-center justify-center px-md py-xs rounded-full">
-              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">lightbulb</span>
+          <a href="../eksplorasi-ide/EksplorasiIde.html" role="tab" aria-selected="true" class="flex flex-col items-center justify-center gap-xs min-h-tap-min py-xs text-on-primary-soft">
+            <span class="inline-flex items-center justify-center px-md py-xs rounded-full bg-primary-soft text-primary">
+              <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">lightbulb</span>
             </span>
             <span data-design-text-token="label-sm" class="font-label text-label-sm">Ide</span>
           </a>
 
-          <a href="../katalog-desain/KatalogDesain.html" role="tab" aria-selected="true" class="flex flex-col items-center justify-center gap-xs min-h-tap-min py-xs text-on-primary-soft">
-            <span class="inline-flex items-center justify-center px-md py-xs rounded-full bg-primary-soft text-primary">
-              <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">palette</span>
+          <a href="../katalog-desain/KatalogDesain.html" role="tab" aria-selected="false" class="flex flex-col items-center justify-center gap-xs min-h-tap-min py-xs text-on-surface-secondary hover:text-on-surface">
+            <span class="inline-flex items-center justify-center px-md py-xs rounded-full">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">palette</span>
             </span>
             <span data-design-text-token="label-sm" class="font-label text-label-sm">Desain</span>
           </a>
@@ -287,76 +289,26 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
   <script>
     (function () {
-      var boxes = document.querySelectorAll('.checklist-item');
-      var bannerKuning = document.getElementById('banner-progres-kuning');
-      var bannerHijau = document.getElementById('banner-progres-hijau');
+      var btnSalin = document.getElementById('btn-salin-kalimat');
+      var toast = document.getElementById('toast-salin');
+      var timer;
 
-      function updateProgress() {
-        var checkedCount = 0;
-        boxes.forEach(function (box) {
-          if (box.checked) checkedCount++;
+      if (btnSalin && toast) {
+        btnSalin.addEventListener('click', function () {
+          var caption =
+            'Sore-sore paling pas ngemil yang hangat dan gurih!\n\n' +
+            'Paket Hemat Jajanan Sore cuma Rp10.000 dapat 3 varian favorit.\n\n' +
+            'Yuk mampir ke Toko Ibu Rina (Jl. Merdeka No.12) atau pesan WA 0812-3456-7890!';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(caption).catch(function () {});
+          }
+          toast.classList.remove('hidden');
+          clearTimeout(timer);
+          timer = setTimeout(function () {
+            toast.classList.add('hidden');
+          }, 3000);
         });
-        if (checkedCount === boxes.length) {
-          bannerKuning.classList.add('hidden');
-          bannerHijau.classList.remove('hidden');
-        } else {
-          bannerHijau.classList.add('hidden');
-          bannerKuning.classList.remove('hidden');
-          bannerKuning.querySelector('strong').textContent = checkedCount + '/4 tercentang — Hampir siap!';
-        }
       }
-
-      boxes.forEach(function (box) {
-        box.addEventListener('change', updateProgress);
-      });
-
-      var isFavorit = false;
-      var btnHeader = document.getElementById('btn-favorit-header');
-      var btnBottom = document.getElementById('btn-simpan-favorit');
-      var iconBottom = document.getElementById('icon-simpan-favorit');
-      var labelBottom = document.getElementById('label-simpan-favorit');
-
-      function renderFavorit() {
-        var headerIcon = btnHeader.querySelector('.material-symbols-outlined');
-        btnHeader.setAttribute('aria-pressed', String(isFavorit));
-        btnBottom.setAttribute('aria-pressed', String(isFavorit));
-
-        if (isFavorit) {
-          headerIcon.textContent = 'favorite';
-          headerIcon.style.fontVariationSettings = "'FILL' 1";
-          btnHeader.classList.add('bg-primary-soft', 'text-primary', 'border-primary');
-          btnHeader.classList.remove('bg-surface-card', 'text-on-surface', 'border-outline');
-
-          iconBottom.textContent = 'favorite';
-          iconBottom.style.fontVariationSettings = "'FILL' 1";
-          labelBottom.textContent = 'Tersimpan di Favorit';
-          btnBottom.classList.remove('bg-primary-soft', 'text-on-primary-soft', 'border-outline');
-          btnBottom.classList.add('bg-success-soft', 'text-on-success-soft', 'border-success');
-          iconBottom.classList.remove('text-primary');
-          iconBottom.classList.add('text-on-success-soft');
-        } else {
-          headerIcon.textContent = 'favorite_border';
-          headerIcon.style.fontVariationSettings = "'FILL' 0";
-          btnHeader.classList.remove('bg-primary-soft', 'text-primary', 'border-primary');
-          btnHeader.classList.add('bg-surface-card', 'text-on-surface', 'border-outline');
-
-          iconBottom.textContent = 'favorite_border';
-          iconBottom.style.fontVariationSettings = "'FILL' 0";
-          labelBottom.textContent = 'Simpan ke Favorit';
-          btnBottom.classList.add('bg-primary-soft', 'text-on-primary-soft', 'border-outline');
-          btnBottom.classList.remove('bg-success-soft', 'text-on-success-soft', 'border-success');
-          iconBottom.classList.add('text-primary');
-          iconBottom.classList.remove('text-on-success-soft');
-        }
-      }
-
-      function toggleFavorit() {
-        isFavorit = !isFavorit;
-        renderFavorit();
-      }
-
-      btnHeader.addEventListener('click', toggleFavorit);
-      btnBottom.addEventListener('click', toggleFavorit);
     })();
   </script>
 
