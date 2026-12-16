@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="id"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Detail Ide — Katalog UMKM</title>
+  <title>Katalog Desain — Katalog UMKM</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -98,152 +98,133 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 <body class="bg-surface text-on-surface font-body antialiased">
   <div class="min-h-[884px] w-full max-w-md mx-auto bg-surface flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
 
-    <!-- App Bar Kontekstual -->
+    <!-- App Bar -->
     <header class="px-lg pt-lg pb-md flex items-center justify-between gap-sm">
-      <div class="flex items-center gap-sm">
-        <a href="../eksplorasi-ide/EksplorasiIde.html" aria-label="Kembali ke Eksplorasi Ide" class="inline-flex items-center justify-center w-tap-min h-tap-min rounded-full bg-surface-card border border-outline text-on-surface hover:bg-primary-soft transition-colors">
-          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">arrow_back</span>
-        </a>
-        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Detail Ide</h1>
-      </div>
-
-      <div class="flex items-center gap-xs">
-        <button type="button" aria-label="Simpan ke favorit" class="inline-flex items-center justify-center w-tap-min h-tap-min rounded-full bg-surface-card border border-outline text-on-surface hover:bg-primary-soft hover:text-primary transition-colors">
-          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">favorite_border</span>
-        </button>
-        <button type="button" aria-label="Masukkan ke folder koleksi" class="inline-flex items-center justify-center w-tap-min h-tap-min rounded-full bg-surface-card border border-outline text-on-surface hover:bg-primary-soft hover:text-primary transition-colors">
-          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">create_new_folder</span>
-        </button>
-      </div>
+      <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Katalog Desain</h1>
+      <a href="../pratinjau-feed/PratinjauFeed.html" class="inline-flex items-center justify-center gap-xs min-h-tap-min px-md py-sm rounded-md bg-surface-card border border-primary text-on-primary-soft hover:bg-primary-soft transition-colors shrink-0">
+        <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">grid_view</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Cek Tampilan IG</span>
+      </a>
     </header>
 
     <!-- Konten Utama -->
     <main class="px-lg flex flex-col gap-lg">
 
-      <!-- Hero Image dengan Label Overlay -->
-      <section aria-label="Contoh hasil foto" class="flex flex-col gap-md">
-        <div class="relative w-full aspect-[16/10] rounded-lg overflow-hidden border border-outline bg-surface-subtle shadow-sm">
-          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKdXbhKOt0Jr5j2zVQC_LWoDl7lk05ZFqoTf75q-GlB9ctyM0gMNH4SB90ZCkWjvjDv_-wCzRN6oM7QLVFy-GWGyRATeDbw0IGNyT-bBzQnwf-NH1E2fXVdODh0m8xAZYRq-706OQ-tmWBB3cuCR5O_Belj9_PethuXZr5_7f5kcPuEl_ELZbMJ4CgJSMYFghxY1h45H5-dOKeyi6C7_mKuqeAtZoUJ25KL8eBd1nhot9_v_O23o007q8jNA" alt="Contoh hasil foto close-up 45 derajat jajanan sore pisang goreng dan risoles" class="w-full h-full object-cover">
-          <div class="absolute bottom-md left-md right-md flex justify-start">
-            <span class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-on-surface text-surface shadow-sm">
-              <span class="material-symbols-outlined text-label-sm" aria-hidden="true">photo_camera</span>
-              <span data-design-text-token="label-sm" class="font-label text-label-sm">Contoh hasil foto dari dekat</span>
-            </span>
-          </div>
-        </div>
-
-        <!-- Judul & Chips -->
-        <div class="flex flex-col gap-sm">
-          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface text-balance">Paket Jajanan Sore Hemat Akhir Pekan</h2>
-          <div class="flex flex-wrap items-center justify-between gap-sm">
-            <div class="flex flex-wrap items-center gap-xs">
-              <span class="inline-flex items-center px-md py-xs rounded-full bg-primary-soft text-on-primary-soft">
-                <span data-design-text-token="label-sm" class="font-label text-label-sm">Jajanan</span>
-              </span>
-              <span class="inline-flex items-center px-md py-xs rounded-full bg-surface-subtle text-on-surface">
-                <span data-design-text-token="label-sm" class="font-label text-label-sm">Foto Produk</span>
-              </span>
-            </div>
-            <!-- COMPONENT: badge-success -->
-            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-success text-on-success">
-              <span class="material-symbols-outlined text-label-sm" aria-hidden="true">schedule</span>
-              <span data-design-text-token="label-sm" class="font-label text-label-sm">10 Menit</span>
-            </span>
-          </div>
-        </div>
-      </section>
-
-      <!-- Langkah 1: Panduan Sudut Foto -->
-      <section aria-labelledby="judul-langkah-1">
-        <article class="bg-surface-card border border-outline rounded-lg p-lg flex flex-col gap-md shadow-sm">
-          <header class="flex items-center gap-sm">
-            <span class="w-8 h-8 rounded-full bg-primary-soft text-primary inline-flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-title-md" aria-hidden="true">camera_alt</span>
-            </span>
-            <h3 id="judul-langkah-1" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Langkah 1: Panduan Sudut Foto</h3>
-          </header>
-
-          <ol class="flex flex-col gap-md">
-            <li class="flex items-start gap-md">
-              <span class="w-7 h-7 rounded-full bg-primary text-on-primary inline-flex items-center justify-center shrink-0 font-label text-label-sm tabular-nums">1</span>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Dekatkan ke cahaya pintu atau jendela, lalu matikan flash HP.</p>
-            </li>
-            <li class="flex items-start gap-md">
-              <span class="w-7 h-7 rounded-full bg-primary text-on-primary inline-flex items-center justify-center shrink-0 font-label text-label-sm tabular-nums">2</span>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Arahkan kamera sedikit miring dari atas supaya jajanan terlihat lebih menarik.</p>
-            </li>
-            <li class="flex items-start gap-md">
-              <span class="w-7 h-7 rounded-full bg-primary text-on-primary inline-flex items-center justify-center shrink-0 font-label text-label-sm tabular-nums">3</span>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Singkirkan plastik dan nota dari latar supaya foto tampak rapi.</p>
-            </li>
-          </ol>
-        </article>
-      </section>
-
-      <!-- Langkah 2: Kalimat Promosi Siap Pakai -->
-      <section aria-labelledby="judul-langkah-2" class="flex flex-col gap-md">
-        <article class="bg-surface-card border border-outline rounded-lg p-lg flex flex-col gap-md shadow-sm">
-          <header class="flex items-center gap-sm">
-            <span class="w-8 h-8 rounded-full bg-secondary-soft text-on-secondary-soft inline-flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_note</span>
-            </span>
-            <h3 id="judul-langkah-2" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Langkah 2: Kalimat Promosi Siap Pakai</h3>
-          </header>
-
-          <div class="flex flex-col gap-sm">
-            <!-- Blok PEMBUKA -->
-            <div class="bg-surface border border-outline rounded-md p-md flex flex-col gap-xs">
-              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary-soft">PEMBUKA</span>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Sore-sore paling pas ngemil yang hangat dan gurih!</p>
-            </div>
-
-            <!-- Blok ISI -->
-            <div class="bg-surface border border-outline rounded-md p-md flex flex-col gap-xs">
-              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary-soft">ISI</span>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Paket Hemat Jajanan Sore cuma Rp10.000 dapat 3 varian favorit.</p>
-            </div>
-
-            <!-- Blok AJAKAN -->
-            <div class="bg-surface border border-outline rounded-md p-md flex flex-col gap-xs">
-              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary-soft">AJAKAN</span>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Yuk mampir ke Toko Ibu Rina (Jl. Merdeka No.12) atau pesan WA 0812-3456-7890!</p>
-            </div>
-          </div>
-        </article>
-
-        <!-- Tombol Aksi Utama & Sekunder -->
-        <div class="flex flex-col gap-sm">
-          <!-- COMPONENT: button-with-icon -->
-          <button id="btn-salin-kalimat" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-sm min-h-tap-min px-lg py-md rounded-md bg-primary text-on-primary hover:bg-primary-hover active:scale-95 transition-transform duration-tap-feedback focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
-            <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
-            <span data-design-text-token="label-lg" class="font-label text-label-lg">Salin Kalimat Promosi</span>
+      <!-- Pilih Gaya Foto (Segmented Control 3 Opsi) -->
+      <section aria-labelledby="judul-gaya" class="flex flex-col gap-sm">
+        <h2 id="judul-gaya" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Pilih Gaya Foto</h2>
+        <div role="tablist" aria-label="Gaya foto desain" class="grid grid-cols-3 gap-xs p-xs rounded-lg bg-surface-card border border-outline">
+          <button role="tab" aria-selected="true" type="button" class="min-h-tap-min rounded-md bg-primary text-on-primary flex items-center justify-center transition-colors">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Minimalis</span>
           </button>
+          <button role="tab" aria-selected="false" type="button" class="min-h-tap-min rounded-md text-on-surface-secondary hover:bg-surface flex items-center justify-center transition-colors">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Ceria</span>
+          </button>
+          <button role="tab" aria-selected="false" type="button" class="min-h-tap-min rounded-md text-on-surface-secondary hover:bg-surface flex items-center justify-center transition-colors">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Elegan</span>
+          </button>
+        </div>
+      </section>
 
-          <div class="grid grid-cols-2 gap-sm">
-            <button type="button" class="inline-flex items-center justify-center gap-xs min-h-tap-min px-md py-sm rounded-md bg-surface-card border border-success text-on-success-soft hover:bg-success-soft transition-colors">
-              <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
-              <span data-design-text-token="label-md" class="font-label text-label-md">Tandai Sudah Dipakai</span>
-            </button>
+      <!-- Contoh Perubahan: Sebelum & Sesudah -->
+      <section aria-labelledby="judul-before-after" class="flex flex-col gap-sm">
+        <h2 id="judul-before-after" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Contoh Perubahan: Sebelum &amp; Sesudah</h2>
 
-            <button type="button" class="inline-flex items-center justify-center gap-xs min-h-tap-min px-md py-sm rounded-md bg-surface-card border border-primary text-on-primary-soft hover:bg-primary-soft transition-colors">
-              <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite_border</span>
-              <span data-design-text-token="label-md" class="font-label text-label-md">Simpan ke Favorit</span>
-            </button>
+        <article class="bg-surface-card border border-outline rounded-lg p-md flex flex-col gap-md shadow-sm">
+          <!-- Frame Sebelum & Sesudah Berdampingan -->
+          <div class="relative w-full aspect-[16/10] rounded-md overflow-hidden border border-outline grid grid-cols-2">
+            <!-- Kiri: SEBELUM (gelap, polos, tanpa harga) -->
+            <div class="relative h-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKdXbhKOt0Jr5j2zVQC_LWoDl7lk05ZFqoTf75q-GlB9ctyM0gMNH4SB90ZCkWjvjDv_-wCzRN6oM7QLVFy-GWGyRATeDbw0IGNyT-bBzQnwf-NH1E2fXVdODh0m8xAZYRq-706OQ-tmWBB3cuCR5O_Belj9_PethuXZr5_7f5kcPuEl_ELZbMJ4CgJSMYFghxY1h45H5-dOKeyi6C7_mKuqeAtZoUJ25KL8eBd1nhot9_v_O23o007q8jNA" alt="Foto produk sebelum diperbaiki pencahayaannya" class="w-full h-full object-cover brightness-50 contrast-75">
+              <span class="absolute top-sm left-sm px-sm py-xs rounded-full bg-on-surface text-surface">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">SEBELUM</span>
+              </span>
+            </div>
+
+            <!-- Kanan: SESUDAH (terang, ada label harga kuning) -->
+            <div class="relative h-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKdXbhKOt0Jr5j2zVQC_LWoDl7lk05ZFqoTf75q-GlB9ctyM0gMNH4SB90ZCkWjvjDv_-wCzRN6oM7QLVFy-GWGyRATeDbw0IGNyT-bBzQnwf-NH1E2fXVdODh0m8xAZYRq-706OQ-tmWBB3cuCR5O_Belj9_PethuXZr5_7f5kcPuEl_ELZbMJ4CgJSMYFghxY1h45H5-dOKeyi6C7_mKuqeAtZoUJ25KL8eBd1nhot9_v_O23o007q8jNA" alt="Foto produk sesudah pencahayaan cerah dengan label harga kuning" class="w-full h-full object-cover brightness-105">
+              <span class="absolute top-sm right-sm px-sm py-xs rounded-full bg-success text-on-success">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">SESUDAH</span>
+              </span>
+              <span class="absolute bottom-sm right-sm px-md py-xs rounded-full bg-secondary text-on-secondary shadow-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">Rp10.000</span>
+              </span>
+            </div>
+
+            <!-- Garis Pemisah Putih & Handle Slider Tengah -->
+            <div class="absolute inset-y-0 left-1/2 -translate-x-1/2 flex flex-col items-center justify-center pointer-events-none">
+              <div class="w-0.5 h-full bg-surface-card"></div>
+              <div class="absolute w-10 h-10 rounded-full bg-surface-card border border-outline text-on-surface shadow-md flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">swap_horiz</span>
+              </div>
+            </div>
           </div>
+
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-secondary text-pretty">
+            Geser garis tengah untuk melihat perubahan pencahayaan &amp; label harga.
+          </p>
+        </article>
+      </section>
+
+      <!-- Contoh Bingkai Gaya Minimalis (Grid 2x2) -->
+      <section aria-labelledby="judul-galeri" class="flex flex-col gap-sm">
+        <h2 id="judul-galeri" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Contoh Bingkai Gaya Minimalis</h2>
+
+        <div class="grid grid-cols-2 gap-md items-stretch">
+          <!-- Kartu 1 -->
+          <article class="h-full bg-surface-card border border-outline rounded-lg overflow-hidden shadow-sm flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKdXbhKOt0Jr5j2zVQC_LWoDl7lk05ZFqoTf75q-GlB9ctyM0gMNH4SB90ZCkWjvjDv_-wCzRN6oM7QLVFy-GWGyRATeDbw0IGNyT-bBzQnwf-NH1E2fXVdODh0m8xAZYRq-706OQ-tmWBB3cuCR5O_Belj9_PethuXZr5_7f5kcPuEl_ELZbMJ4CgJSMYFghxY1h45H5-dOKeyi6C7_mKuqeAtZoUJ25KL8eBd1nhot9_v_O23o007q8jNA" alt="Contoh tata letak Bingkai Harga Pojok Bawah" class="w-full aspect-square object-cover bg-surface-subtle">
+            <div class="p-md flex-1 flex flex-col justify-between gap-sm">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface text-balance">Bingkai Harga Pojok Bawah</h3>
+              <a href="../detail-desain/DetailDesain.html" class="inline-flex items-center gap-xs text-on-primary-soft hover:underline">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Lihat Detail</span>
+                <span class="material-symbols-outlined text-label-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Kartu 2 -->
+          <article class="h-full bg-surface-card border border-outline rounded-lg overflow-hidden shadow-sm flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCvwqa7qDyqoQsnMS-QZIPSwldk9t5IzPA50u5vRIIEJkK5wSxgdctXZvIAP0JTGVRsagxBUTUvpPdAc3KSBlwwr277p_UeXe1wZvBVN1Qz3yF_7DttX0GPZsOcbRh1s_LoX9nyGzx5zPf2waU0lSmIv8ne-DU0oh1W336l5DvNEawegUdAtIcSGZbo436M7e3ZBd7npMOrZsr14JRLCtpXEUq1LFrcTkbZv7W3ruvMGn60jtXuXqQpmy-4YGVvZQ" alt="Contoh tata letak Katalog 2 Menu Terlaris" class="w-full aspect-square object-cover bg-surface-subtle">
+            <div class="p-md flex-1 flex flex-col justify-between gap-sm">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface text-balance">Katalog 2 Menu Terlaris</h3>
+              <a href="../detail-desain/DetailDesain.html" class="inline-flex items-center gap-xs text-on-primary-soft hover:underline">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Lihat Detail</span>
+                <span class="material-symbols-outlined text-label-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Kartu 3 -->
+          <article class="h-full bg-surface-card border border-outline rounded-lg overflow-hidden shadow-sm flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCtKNbIf6tpbNNjUbHBD285irbUP_wxxGYJWeHW57tNSWIpjACbGBRC663G6UxCqxWegrxYR8-J6nkUMd2NsqMCZr2AhV4vRUE4djIbV-CzPR80xaT3h-oBsidguuwaNNmcNZ8XvBs2DHG0ZUV8Hv-sQmVIarPq4tPPaQkN2mjwd8F7_loOvWYpnlNxsz9hSVc26BFvJy3DNM8C3QMys2rRCI3l3PdWzLqsPTkUWIbHwCK4amGoPXg0P7aeRg" alt="Contoh tata letak Poster Promo Akhir Pekan" class="w-full aspect-square object-cover bg-surface-subtle">
+            <div class="p-md flex-1 flex flex-col justify-between gap-sm">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface text-balance">Poster Promo Akhir Pekan</h3>
+              <a href="../detail-desain/DetailDesain.html" class="inline-flex items-center gap-xs text-on-primary-soft hover:underline">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Lihat Detail</span>
+                <span class="material-symbols-outlined text-label-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Kartu 4 -->
+          <article class="h-full bg-surface-card border border-outline rounded-lg overflow-hidden shadow-sm flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA7-FiriwqftMNurtfgzcP9iUuhbd-fIgmIA5ucI2ZoZcUXTwXHWtYgUevFEoctpUcXru-bKOmcOQuhOX_lb3d9hdBuIwHWFZHc57y_Q4DoB44vVPyLmhSTDAeCcDEJfrH4XzTfVKCSbhD2tqpY0jO-tfSGikCfJYRbRe1JqD6mlkLKa4o77wbRpM0mJ5G94DlcQ8GcmgQ-TqqwNdccBlLuPiXxLu8yuE_MXxcUWSahFS19N3w_OuOzlfdD8iCs" alt="Contoh tata letak Info Jam Buka dan Lokasi Toko" class="w-full aspect-square object-cover bg-surface-subtle">
+            <div class="p-md flex-1 flex flex-col justify-between gap-sm">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface text-balance">Info Jam Buka &amp; Lokasi Toko</h3>
+              <a href="../detail-desain/DetailDesain.html" class="inline-flex items-center gap-xs text-on-primary-soft hover:underline">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Lihat Detail</span>
+                <span class="material-symbols-outlined text-label-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
         </div>
       </section>
 
     </main>
 
-    <!-- Toast Sukses State Kedua -->
-    <div id="toast-salin" role="status" aria-live="polite" class="hidden fixed bottom-20 left-0 right-0 z-30 flex justify-center px-lg pointer-events-none">
-      <div class="w-full max-w-md bg-success text-on-success rounded-md px-lg py-md shadow-md flex items-center gap-sm pointer-events-auto">
-        <span class="material-symbols-outlined text-title-md shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
-        <span data-design-text-token="label-md" class="font-label text-label-md">Kalimat promosi berhasil disalin!</span>
-      </div>
-    </div>
-
-    <!-- Bottom Navigation Tetap 5 Tab (Tab Ide Aktif) -->
+    <!-- Bottom Navigation Tetap 5 Tab (Tab Desain Aktif) -->
     <nav aria-label="Menu utama aplikasi" class="fixed bottom-0 left-0 right-0 z-20 flex justify-center pointer-events-none">
       <div class="w-full max-w-md bg-surface-card border-t border-outline px-sm py-xs pointer-events-auto">
         <div role="tablist" aria-label="Navigasi utama" class="grid grid-cols-5 items-center">
@@ -254,16 +235,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <span data-design-text-token="label-sm" class="font-label text-label-sm">Beranda</span>
           </a>
 
-          <a href="../eksplorasi-ide/EksplorasiIde.html" role="tab" aria-selected="true" class="flex flex-col items-center justify-center gap-xs min-h-tap-min py-xs text-on-primary-soft">
-            <span class="inline-flex items-center justify-center px-md py-xs rounded-full bg-primary-soft text-primary">
-              <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">lightbulb</span>
+          <a href="../eksplorasi-ide/EksplorasiIde.html" role="tab" aria-selected="false" class="flex flex-col items-center justify-center gap-xs min-h-tap-min py-xs text-on-surface-secondary hover:text-on-surface">
+            <span class="inline-flex items-center justify-center px-md py-xs rounded-full">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">lightbulb</span>
             </span>
             <span data-design-text-token="label-sm" class="font-label text-label-sm">Ide</span>
           </a>
 
-          <a href="../katalog-desain/KatalogDesain.html" role="tab" aria-selected="false" class="flex flex-col items-center justify-center gap-xs min-h-tap-min py-xs text-on-surface-secondary hover:text-on-surface">
-            <span class="inline-flex items-center justify-center px-md py-xs rounded-full">
-              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">palette</span>
+          <a href="../katalog-desain/KatalogDesain.html" role="tab" aria-selected="true" class="flex flex-col items-center justify-center gap-xs min-h-tap-min py-xs text-on-primary-soft">
+            <span class="inline-flex items-center justify-center px-md py-xs rounded-full bg-primary-soft text-primary">
+              <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">palette</span>
             </span>
             <span data-design-text-token="label-sm" class="font-label text-label-sm">Desain</span>
           </a>
@@ -286,31 +267,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </nav>
 
   </div>
-
-  <script>
-    (function () {
-      var btnSalin = document.getElementById('btn-salin-kalimat');
-      var toast = document.getElementById('toast-salin');
-      var timer;
-
-      if (btnSalin && toast) {
-        btnSalin.addEventListener('click', function () {
-          var caption =
-            'Sore-sore paling pas ngemil yang hangat dan gurih!\n\n' +
-            'Paket Hemat Jajanan Sore cuma Rp10.000 dapat 3 varian favorit.\n\n' +
-            'Yuk mampir ke Toko Ibu Rina (Jl. Merdeka No.12) atau pesan WA 0812-3456-7890!';
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(caption).catch(function () {});
-          }
-          toast.classList.remove('hidden');
-          clearTimeout(timer);
-          timer = setTimeout(function () {
-            toast.classList.add('hidden');
-          }, 3000);
-        });
-      }
-    })();
-  </script>
 
 
 </body></html>
